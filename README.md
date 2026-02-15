@@ -50,5 +50,5 @@ The project explores combined cipher implementation.
 
 OR
 
-1. Go to Releases and download `BubbleSort Visualiser.exe`
-2. Run `BubbleSort Visualiser.exe`
+1. Go to Releases and download `TST-Cipher.zip`
+2. Extract and run `TST-Cipher.exe`
